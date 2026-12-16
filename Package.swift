@@ -3,8 +3,9 @@ import PackageDescription
 
 let package = Package(
     name: "Volume",
-    platforms: [.macOS(.v14)],
+    platforms: [.macOS("14.2")],
     targets: [
-        .executableTarget(name: "Volume", path: "Sources/Volume")
+        .executableTarget(name: "Volume", path: "Sources/Volume"),
+        .testTarget(name: "VolumeTests", dependencies: ["Volume"])
     ]
 )
