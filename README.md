@@ -12,9 +12,16 @@ So I went looking for an app to fix it. The App Store had a few volume mixers, a
 
 That's when I decided to build my own. Volume sits in the menu bar and puts every app that's making sound in one place, each with its own slider. You can turn FaceTime down without touching your music, and nothing pops up while you're trying to pay attention.
 
-## Build
+## Install
 
 Needs macOS 14.2 or later, because it uses Core Audio process taps.
+
+1. Download `Volume.zip` from the [latest release](https://github.com/ParamPate/MixBar/releases/latest) and unzip it.
+2. Drag `Volume.app` into your Applications folder and open it.
+3. The app isn't signed with a paid Apple developer account, so macOS will say it can't verify it. Click Done, then go to System Settings > Privacy & Security, scroll down and click Open Anyway. You only have to do this once.
+4. Click the sliders icon in the menu bar. The first time you change an app's volume, macOS asks for permission to capture system audio. Allow it.
+
+## Build from source
 
 ```bash
 ./build.sh
