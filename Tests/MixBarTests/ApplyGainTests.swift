@@ -1,6 +1,6 @@
 import CoreAudio
 import Testing
-@testable import Volume
+@testable import MixBar
 
 @Test func scalesSamplesAndSilencesExtraOutput() {
     var input: [Float] = [1, -0.5, 0.25, 1]
