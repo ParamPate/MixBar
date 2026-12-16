@@ -22,3 +22,7 @@ open build/Volume.app
 ```
 
 The first time you change an app's volume, macOS asks for permission to capture system audio.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
