@@ -2,10 +2,10 @@
 import PackageDescription
 
 let package = Package(
-    name: "Volume",
+    name: "MixBar",
     platforms: [.macOS("14.2")],
     targets: [
-        .executableTarget(name: "Volume", path: "Sources/Volume"),
-        .testTarget(name: "VolumeTests", dependencies: ["Volume"])
+        .executableTarget(name: "MixBar", path: "Sources/MixBar"),
+        .testTarget(name: "MixBarTests", dependencies: ["MixBar"])
     ]
 )

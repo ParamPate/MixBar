@@ -56,7 +56,7 @@ final class AppTap {
             throw CoreAudioError(step: "Read output device", status: kAudioHardwareBadDeviceError)
         }
         let aggregate: [String: Any] = [
-            kAudioAggregateDeviceNameKey: "Volume tap",
+            kAudioAggregateDeviceNameKey: "MixBar tap",
             kAudioAggregateDeviceUIDKey: UUID().uuidString,
             kAudioAggregateDeviceMainSubDeviceKey: outputUID,
             kAudioAggregateDeviceIsPrivateKey: true,

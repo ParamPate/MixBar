@@ -84,13 +84,13 @@ struct AppRow: View {
 }
 
 @main
-struct VolumeApp: App {
+struct MixBarApp: App {
     @StateObject private var mixer = Mixer()
 
     var body: some Scene {
-        MenuBarExtra("Volume", systemImage: "slider.horizontal.3") {
+        MenuBarExtra("MixBar", systemImage: "slider.horizontal.3") {
             VStack(alignment: .leading, spacing: 12) {
-                Text("Volume").font(.headline)
+                Text("MixBar").font(.headline)
                 if mixer.apps.isEmpty {
                     Text("No apps are playing sound.").foregroundStyle(.secondary)
                 }
@@ -99,7 +99,7 @@ struct VolumeApp: App {
                     Text(error).font(.caption).foregroundStyle(.red).fixedSize(horizontal: false, vertical: true)
                 }
                 Divider()
-                Button("Quit Volume") { NSApplication.shared.terminate(nil) }
+                Button("Quit MixBar") { NSApplication.shared.terminate(nil) }
             }
             .padding()
             .frame(width: 300)
